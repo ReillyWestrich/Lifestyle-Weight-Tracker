@@ -1,0 +1,1 @@
+This project was created to further my skills in cleaning, analysing, and reporting on large data sets. I wanted to find meaningfull insights into the relationship between weight loss and lifestyle. I utilized statistical analysis and visualizations to report on my findings. 
